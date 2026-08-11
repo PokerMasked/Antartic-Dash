@@ -1,0 +1,12 @@
+name: AntarticDash
+version: '1.0'
+main: me.poker.antarticDash.AntarticDash
+api-version: '1.21'
+author: PokerMasked
+description: Shift + Right-Click with a custom Netherite sword to dash 25 blocks in the air.
+
+commands:
+  antarticdash:
+    description: Give custom dash items to target players.
+    permission: antarticdash.admin
+    usage: /antarticdash give <player> <amount>
