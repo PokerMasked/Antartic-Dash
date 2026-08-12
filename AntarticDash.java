@@ -49,7 +49,6 @@ public final class AntarticDash extends JavaPlugin implements Listener, CommandE
 
     @Override
     public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
-        // Fix: Explicitly check indices args[0], args[1], and args[2]
         if (args.length >= 3 && args[0].equalsIgnoreCase("give")) {
             Player target = Bukkit.getPlayer(args[1]);
             if (target == null) {
